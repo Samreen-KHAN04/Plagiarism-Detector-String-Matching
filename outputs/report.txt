@@ -1,0 +1,15 @@
+
+==================================================
+PLAGIARISM DETECTION REPORT
+==================================================
+
+Similarity Score : 69.9%
+Matched Segments : 3
+
+MATCHED CONTENT
+------------------------------
+1. Data Structures are important for efficient programming
+2. Algorithms help solve problems efficiently
+3. Python is widely used in software development
+
+End of Report

@@ -1,0 +1,11 @@
+Data Structures are important for efficient programming.
+
+Algorithms help solve problems efficiently.
+
+Python is widely used in software development.
+
+Machine learning is becoming popular.
+
+Rabin Karp algorithm uses rolling hash values.
+
+Cloud computing enables scalable systems.

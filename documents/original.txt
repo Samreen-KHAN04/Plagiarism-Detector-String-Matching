@@ -1,0 +1,5 @@
+Data Structures are important for efficient programming.
+
+Algorithms help solve problems efficiently.
+
+Python is widely used in software development.
